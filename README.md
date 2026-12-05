@@ -1,24 +1,24 @@
-<p align="center"><img src="icone.png" width="140" alt="Proxemis"></p>
+<p align="center"><img src="icone.png" width="140" alt="Proxemie"></p>
 
-<h1 align="center">Proxemis</h1>
+<h1 align="center">Proxemie</h1>
 <p align="center"><b>La messagerie qui marche SANS Internet</b><br>
 Discutez, appelez et partagez avec les personnes autour de vous, par Bluetooth et Wi‑Fi : sans réseau, sans crédit.</p>
 
 <p align="center">
-  <a href="https://github.com/petroscrevitesacha-pixel/proximes-telechargement/releases/latest/download/Proxemis.apk"><b>📲 TÉLÉCHARGER PROXEMIS (APK Android)</b></a>
+  <a href="https://github.com/petroscrevitesacha-pixel/proximes-telechargement/releases/latest/download/Proxemie.apk"><b>📲 TÉLÉCHARGER PROXEMIE (APK Android)</b></a>
 </p>
 
 ---
 
 ## 📲 Installer en 4 étapes
-1. Touchez **[Télécharger Proxemis](https://github.com/petroscrevitesacha-pixel/proximes-telechargement/releases/latest/download/Proxemis.apk)** et attendez la fin du téléchargement.
-2. Ouvrez le fichier **Proxemis.apk** (application *Fichiers* → *Téléchargements*).
+1. Touchez **[Télécharger Proxemie](https://github.com/petroscrevitesacha-pixel/proximes-telechargement/releases/latest/download/Proxemie.apk)** et attendez la fin du téléchargement.
+2. Ouvrez le fichier **Proxemie.apk** (application *Fichiers* → *Téléchargements*).
 3. Si Android le demande, autorisez **« Installer des applications inconnues »** pour cette application, puis revenez en arrière.
 4. Touchez **Installer**, puis **Ouvrir**.
 
-> Proxemis vient directement de son créateur, pas du Play Store : c'est pour cela qu'Android demande cette autorisation.
+> Proxemie vient directement de son créateur, pas du Play Store : c'est pour cela qu'Android demande cette autorisation.
 
-## ✨ Ce que fait Proxemis
+## ✨ Ce que fait Proxemie
 - 💬 Messages, vocaux, photos et fichiers **sans Internet**
 - 📞 Appels audio et vidéo
 - 🤝 Les messages passent **d'ami en ami** pour aller plus loin
@@ -34,4 +34,4 @@ Discutez, appelez et partagez avec les personnes autour de vous, par Bluetooth e
 WhatsApp : **+243 814 311 333** (Celestin Mwangalay)
 
 ## 🔁 Partagez sans Internet
-Une fois installé, Proxemis peut s'envoyer lui-même à un ami proche : dans une discussion, menu **⋮ → 📲 Envoyer l'application Proxemis**.
+Une fois installé, Proxemie peut s'envoyer lui-même à un ami proche : dans une discussion, menu **⋮ → 📲 Envoyer l'application Proxemie**.

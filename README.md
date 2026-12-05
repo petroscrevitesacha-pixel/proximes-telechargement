@@ -5,7 +5,7 @@
 Discutez, appelez et partagez avec les personnes autour de vous, par Bluetooth et Wi‑Fi : sans réseau, sans crédit.</p>
 
 <p align="center">
-  <a href="https://github.com/petroscrevitesacha-pixel/proximes-telechargement/releases/latest/download/Proxemis.apk"><b>📲 TÉLÉCHARGER PROXIMES (APK Android)</b></a>
+  <a href="https://github.com/petroscrevitesacha-pixel/proximes-telechargement/releases/latest/download/Proxemis.apk"><b>📲 TÉLÉCHARGER PROXEMIS (APK Android)</b></a>
 </p>
 
 ---
